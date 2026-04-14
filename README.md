@@ -27,4 +27,4 @@ Một tựa game Cờ Caro (Gomoku) 20x20 dành cho 2 người chơi trên cùng
 ### Các bước chạy:
 1. Clone dự án về máy:
    ```bash
-   git clone [https://github.com/tio-hash/CaroGame.git](https://github.com/tio-hash/CaroGame.git)
+   git clone https://github.com/tio-hash/CaroGame.git
