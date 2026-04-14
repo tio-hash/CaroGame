@@ -1,0 +1,12 @@
+# Bỏ qua các thư mục biên dịch
+bin/
+obj/
+
+# Bỏ qua các file cấu hình người dùng của Visual Studio
+.vs/
+*.user
+*.suo
+
+# Bỏ qua database sinh ra trong quá trình chạy thử
+*.db
+*.sqlite
